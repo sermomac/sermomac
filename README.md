@@ -5,7 +5,7 @@
 
 <h2>👨‍💻 Software Development Projects:</h2>
 
-- <b>Big Berlin Hack - 2026</b>
+- <b>BIG BERLIN HACK [Tech Europe] - 2026</b>
   - [Tohether with Chinaedu C Teteh we built an Audit Clue that Checks and Displays audit frauds](https://github.com/CammyTetehJr/audit-clue)
 
 - <b>PYTHON</b>
